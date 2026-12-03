@@ -2,14 +2,6 @@
 {% block content %}
   {{ super() }}
 
-  {% if git_page_authors %}
-    <div class="md-source-date">
-      <small>
-          作者：{{ git_page_authors | default('enable mkdocs-git-authors-plugin') }}
-      </small>
-    </div>
-  {% endif %}
-
   <h3 id="__comments">{{ lang.t("meta.comments") }}</h2>
   <script src="https://giscus.app/client.js"
         data-repo="thu-cs-lab/TCP-Lab-Docs"
